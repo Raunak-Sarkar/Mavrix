@@ -1,92 +1,148 @@
+ <div align="center">
 
-# Mavrix 🤖
+# 🤖 Mavrix
 
-**Mavrix** is a local AI assistant built from scratch using Python. It connects to a local model running on **Ollama**, so you don't need any paid API keys or heavy frameworks to run it.
+### A Local AI Assistant Built with Python and Ollama
 
-I built this project to learn how AI agents work under the hood — including memory, tool calling, document searching (RAG), and connecting to external servers (MCP).
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-black?style=for-the-badge&logo=ollama)
+![MCP](https://img.shields.io/badge/MCP-Integration-purple?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-Agent-green?style=for-the-badge)
 
-## ✨ Key Features
+</div>
 
-- **Runs Locally:** Uses Ollama via an OpenAI-compatible API, keeping everything free and private on your machine.
-- **Conversation Memory:** Remembers your chat history during a session and saves every chat as a JSON file so you can close the app and continue later.
-- **Chat Commands:** Includes simple built-in commands like `/new` (start fresh), `/chats` (view saved chats), and `/resume` (continue an old chat).
-- **Real-Time Streaming:** Prints answers word-by-word as the AI generates them. You can also press `Ctrl+C` to stop a response anytime.
-- **Local Tool Calling:** Can run Python functions (like checking the weather) directly from your code and handle multiple tool steps safely.
-- **Answer from Your Documents (RAG):** Searches your own text documents to answer questions accurately, cites the exact source, and tells you if it doesn't know the answer.
-- **MCP Support:** Connects to a separate utility server using the Model Context Protocol (MCP) to use extra tools like getting the current time or user's city.
+---
 
-## 🛠️ Tools It Can Use
+## 🚀 About Mavrix
 
-Mavrix uses a mix of local Python functions and external MCP tools:
+**Mavrix** is a personal AI assistant developed using Python and Ollama. It uses a locally running Large Language Model (LLM) to understand user questions and provide helpful responses.
 
-### Local Tools
-- `get_city_weather` — Gets the weather for a city.
-- `search_knowledge_base` — Searches your local documents for relevant information.
+The main goal of this project is to explore how AI agents work, how they use external tools, and how they can retrieve information from custom documents.
 
-### MCP Tools
-- `get_current_time` — Gets the current time.
-- `get_user_city` — Finds the user's city.
+Mavrix supports conversation history, tool calling, MCP integration, and Retrieval-Augmented Generation (RAG).
 
-## 💻 Tech Stack
+## ✨ Features
 
-- **Python** — Core programming language.
-- **Ollama** — Runs local AI models and embeddings.
-- **FastMCP** — Builds and connects MCP tool servers.
-- **JSON** — Stores chat history and vector data locally.
+- **Local AI Model:** Runs AI models locally using Ollama.
+- **Conversation Memory:** Maintains conversation history and saves chats for future use.
+- **Tool Calling:** Uses Python functions to perform different tasks.
+- **MCP Integration:** Connects with external tools through the Model Context Protocol.
+- **Agentic Workflow:** Can perform multiple tool calls to complete a task.
+- **RAG (Retrieval-Augmented Generation):** Retrieves relevant information from custom documents.
+- **Knowledge Base:** Answers questions using stored documents and provides source references.
+- **Streaming Responses:** Displays responses as they are generated.
+- **Debug Mode:** Shows the steps performed by the assistant.
+- **ChromaDB Example:** Demonstrates storing and searching vector embeddings.
 
-## 🚀 How to Run
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Ollama | Running local AI models |
+| Qwen3 | Language model |
+| OpenAI-compatible API | Communication with the model |
+| FastMCP | MCP client and server integration |
+| ChromaDB | Vector database experimentation |
+| Embeddings | Document representation and similarity search |
+| JSON | Conversation and data storage |
+
+## ⚙️ Installation and Setup
 
 ### Prerequisites
 
-1. Install [Python](https://www.python.org/downloads/).
-2. Install [Ollama](https://ollama.com/).
-3. Make sure Ollama is installed and running on your computer.
-4. Pull the model required by your project.
+- Python 3.10 or above
+- [Ollama](https://ollama.com/download)
+- Git
 
-### Installation & Usage
+### 1. Clone the repository
 
-1. Clone the repository:
+```bash
+git clone https://github.com/Raunak-Sarkar/Mavrix.git
+cd Mavrix
+```
 
-   ```bash
-   git clone <your-repository-url>
-   ```
+### 2. Create a virtual environment
 
-2. Navigate to the project directory:
+```bash
+python -m venv .venv
+```
 
-   ```bash
-   cd Mavrix
-   ```
+Activate it:
 
-3. Run the assistant:
+**Windows**
+```bash
+.venv\Scripts\activate
+```
 
-   ```bash
-   python simple_ai_assistant.py
-   ```
+**Linux / macOS**
+```bash
+source .venv/bin/activate
+```
 
-4. Start chatting with Mavrix!
+### 3. Install dependencies
 
-## 💬 Available Chat Commands
+```bash
+pip install -r requirements.txt
+```
 
-| Command | Description |
-|---------|-------------|
-| `/new` | Start a new conversation. |
-| `/chats` | View previously saved conversations. |
-| `/resume` | Resume an existing conversation. |
+### 4. Download the required Ollama models
 
-## 🔒 Privacy
+```bash
+ollama pull qwen3:1.7b
+ollama pull nomic-embed-text
+```
 
-Mavrix runs using a locally hosted Ollama model. Your conversations and local documents stay on your machine, subject to any external services or tools you configure.
+Make sure Ollama is running on your system.
 
-## 📌 Project Goals
+### 5. Configure environment variables
 
-This project was built to understand the fundamentals of AI agents by implementing core functionality from scratch:
+Create a `.env` file in the project directory and configure the required settings.
 
-- Conversation management and memory.
-- Tool calling and execution.
-- Retrieval-Augmented Generation (RAG).
-- Model Context Protocol (MCP) integration.
-- Streaming responses from local language models.
+Use `.env.example` as a reference if available.
 
-## 🤝 Contributing
+### 6. Run Mavrix
 
-Contributions, suggestions, and improvements are welcome!
+```bash
+python simple_ai_assistant.py
+```
+
+## 💡 Example Questions
+
+You can try asking Mavrix questions such as:
+
+- What is the current time?
+- What is the weather in my city?
+- Explain the company's leave policy.
+- What is the root cause of a particular incident?
+- Find information from my knowledge base.
+
+## 🎯 Learning Outcomes
+
+While developing Mavrix, I explored:
+
+- Building an AI assistant using Python.
+- Understanding LLMs and local model execution.
+- Implementing function calling and multi-step tool execution.
+- Working with Model Context Protocol (MCP).
+- Understanding RAG and vector embeddings.
+- Managing conversation history and persistent storage.
+- Connecting different components to build an AI agent.
+
+## 🔮 Future Improvements
+
+- Add more useful tools and integrations.
+- Improve long-term memory.
+- Build a user-friendly graphical interface.
+- Improve document retrieval and response accuracy.
+- Explore more advanced agentic AI capabilities.
+
+---
+
+<div align="center">
+
+**Developed by [Raunak Sarkar](https://github.com/Raunak-Sarkar)**
+
+*Learning, Building, and Exploring AI.*
+
+</div>

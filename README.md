@@ -90,13 +90,3 @@ This project was built to understand the fundamentals of AI agents by implementi
 ## 🤝 Contributing
 
 Contributions, suggestions, and improvements are welcome!
-
-Feel free to fork the repository, open an issue, or submit a pull request.
-
-## 📄 License
-
-Add your preferred license here (e.g., MIT License).
-
----
-
-**Built with ❤️ using Python and Ollama.**

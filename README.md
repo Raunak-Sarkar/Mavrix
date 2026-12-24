@@ -2,9 +2,9 @@
 
 # 🤖 Mavrix
 
-### A Local AI Assistant Built with Python and Ollama
+### A Local AI Assistant 
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-black?style=for-the-badge&logo=ollama)
 ![MCP](https://img.shields.io/badge/MCP-Integration-purple?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Agent-green?style=for-the-badge)
@@ -32,7 +32,6 @@ Mavrix supports conversation history, tool calling, MCP integration, and Retriev
 - **Knowledge Base:** Answers questions using stored documents and provides source references.
 - **Streaming Responses:** Displays responses as they are generated.
 - **Debug Mode:** Shows the steps performed by the assistant.
-- **ChromaDB Example:** Demonstrates storing and searching vector embeddings.
 
 ## 🛠️ Technologies Used
 
@@ -40,10 +39,9 @@ Mavrix supports conversation history, tool calling, MCP integration, and Retriev
 |---|---|
 | Python | Main programming language |
 | Ollama | Running local AI models |
-| Qwen3 | Language model |
+| Qwen3:1.7b | Language model |
 | OpenAI-compatible API | Communication with the model |
 | FastMCP | MCP client and server integration |
-| ChromaDB | Vector database experimentation |
 | Embeddings | Document representation and similarity search |
 | JSON | Conversation and data storage |
 
@@ -51,7 +49,7 @@ Mavrix supports conversation history, tool calling, MCP integration, and Retriev
 
 ### Prerequisites
 
-- Python 3.10 or above
+- Python 3.12 or above
 - [Ollama](https://ollama.com/download)
 - Git
 

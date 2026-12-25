@@ -6,6 +6,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-black?style=for-the-badge&logo=ollama)
+![Qwen3](https://img.shields.io/badge/Model-qwen3:1.7b-6366f1?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-Integration-purple?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Agent-green?style=for-the-badge)
 
@@ -97,8 +98,6 @@ Make sure Ollama is running on your system.
 
 Create a `.env` file in the project directory and configure the required settings.
 
-Use `.env.example` as a reference if available.
-
 ### 6. Run Mavrix
 
 ```bash
@@ -112,8 +111,8 @@ You can try asking Mavrix questions such as:
 - What is the current time?
 - What is the weather in my city?
 - Explain the company's leave policy.
-- What is the root cause of a particular incident?
-- Find information from my knowledge base.
+- Who is Virat Kohili?
+- Who is Rabindranath Tagore?
 
 ## 🎯 Learning Outcomes
 
